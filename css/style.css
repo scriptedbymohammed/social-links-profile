@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+}
+
+a,span{
+    display: inline-block;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+#home{
+    min-height:  100dvh;
+    background-color: var(--grey-900);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#home .card{
+    width: 400px;
+    background-color: var(--grey-800);
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+#home .card img{
+    display: inline-block;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+}
+
+#home .card .dev-name{
+    color: var(--white);
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+#home .card .dev-location{
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 20px;
+}
+
+
+#home .card .dev-title{
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 400;
+}
+
+
+#home .card .links{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 32px 0;
+}
+
+#home .card .links li{
+    width: 100%;
+}
+
+#home .card .links a{
+    width: 100%;  
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: var(--white);
+    background-color: var(--grey-700);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease-out, background-color 0.2s ease-in-out;
+}
+#home .card .links a:hover{
+    color: var(--grey-900);
+    background-color: var(--green);
+}
